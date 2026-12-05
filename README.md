@@ -53,12 +53,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/h-telemetry.svg" width="100%" alt="05 Telemetry" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saoshyant-mansouri&show_icons=true&hide_border=true&bg_color=17150f&title_color=e4572e&text_color=ece2c9&icon_color=f2c84b&ring_color=e4572e&custom_title=SIGNAL%20STRENGTH" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saoshyant-mansouri&layout=compact&hide_border=true&bg_color=17150f&title_color=e4572e&text_color=ece2c9&custom_title=FUEL%20MIX" alt="Top languages" />
+  <img src="assets/telemetry.svg" width="100%" alt="Telemetry: live GitHub contributions, commits, pull requests, repos, stars, followers and language mix, refreshed daily." />
 </p>
 
 <p align="center">
